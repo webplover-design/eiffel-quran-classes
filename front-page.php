@@ -17,7 +17,7 @@
           <a href="#faqs">FAQs</a>
           <a href="#trial-modal">Contact</a>
         </nav>
-        <a class="trial-popup-trigger button button-primary header-cta" href="#trial-modal">Book a Free Trial</a>
+        <a class="trial-popup-trigger button button-primary header-cta" href="#trial-modal">Bhgjghjfghjfgjal</a>
         <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
         </button>
@@ -32,7 +32,7 @@
           <div class="hero-grid">
             <div class="hero-copy">
               <span class="eyebrow">Live online Quran classes for every age</span>
-              <h1>Learn the Quran online with <em>a dedicated teacher.</em></h1>
+              <h1>Learn zdgdhgfhdx.</h1>
               <p>Personal Quran lessons for children and adults, with flexible timings and a simple way to begin with a free trial.</p>
               <div class="hero-actions">
                 <a class="trial-popup-trigger button button-primary" href="#trial-modal">Book a Free Trial <span aria-hidden="true">↗</span></a>
